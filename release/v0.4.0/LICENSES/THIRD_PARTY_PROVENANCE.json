@@ -1,0 +1,66 @@
+{
+  "hackios-xnu-kernel/prebuilt/uefi/mkbootimg.py": {
+    "origin": "Android Open Source Project (system/tools/mkbootimg)",
+    "license": "Apache-2.0",
+    "license_note": "Inline header in mkbootimg.py"
+  },
+  "hackios-xnu-kernel/prebuilt/avb/avbtool.py": {
+    "origin": "Android Open Source Project (external/avb)",
+    "license": "MIT",
+    "license_note": "Inline header in avbtool.py"
+  },
+  "TrollStore": {
+    "origin": "TrollStore submodule (https://github.com/opa334/TrollStore, k90-port)",
+    "license": "MIT / BSD-4-Clause (RootHelper/uicache.m)",
+    "license_file": "LICENSES/TrollStore.LICENSE"
+  },
+  "qualcomm-gpu-firmware": {
+    "files": [
+      "gen80000_aqe.fw",
+      "gen80000_gmu.bin",
+      "gen80000_sqe.fw"
+    ],
+    "origin": "Qualcomm Adreno 8xx firmware redistribution (firmware-gen8/)",
+    "license": "Qualcomm firmware redistribution license",
+    "license_file": "LICENSES/qualcomm-gpu-firmware.LICENSE.txt",
+    "notice_file": "LICENSES/qualcomm-gpu-firmware.NOTICE.txt"
+  },
+  "apfs-tool": {
+    "files": [
+      "apfs-tool-Darwin",
+      "apfs-tool-Linux-x86_64",
+      "apfs-tool-Linux-aarch64"
+    ],
+    "origin": "Built from hackios-xnu-userland/tools/apfs/apfs-tool.c and hackios-xnu-kernel/xnu/files/bsd/miscfs/apfs/apfs_lib.c",
+    "license": "Project kernel/userland licenses",
+    "license_file": "LICENSES/hackios-xnu-userland.LICENSE"
+  },
+  "sapd": {
+    "files": [
+      "payload/flashboot.apfs (/bin/sapd)"
+    ],
+    "origin": "Built from hackios-xnu-userland/userland/src/sapd with github.com/majd/ipatool/v2@v2.7.0 and unicorn-engine/unicorn@2.1.4 into flashboot.apfs (mounted at /private/preboot/bin/sapd, standalone HTTP 127.0.0.1:8099 daemon; Apple CoreFP assets are not distributed and are fetched on device into /private/var)",
+    "license": "MIT (sapd, ipatool) and GPL-2.0-only (Unicorn, sapd executable only; complete corresponding source archive hackios-k90-VERSION-sapd-src.tar.gz emitted alongside release)",
+    "license_file": "LICENSES/sapd-unicorn.GPL-2.0.txt",
+    "notice_file": "LICENSES/sapd-ipatool.LICENSE.txt"
+  },
+  "vendor-firmware-local-extract": {
+    "files": [
+      "amss20.bin",
+      "bd_p11.elf",
+      "camera-ov20b-front-mode4.tab",
+      "camera-ov20b40.isp",
+      "camera-ovx8000-wide-mode24.tab",
+      "camera-ovx8000.isp",
+      "gen80000_zap.mbn",
+      "hmtbtfw20.tlv",
+      "hmtbtfw20.ver",
+      "hmtnv20.bin",
+      "phy_ucode20.elf",
+      "regdb.bin",
+      "vpu35_4v.mbn"
+    ],
+    "origin": "Extracted locally from the user's own device partitions by assemble.py (not distributed in release)",
+    "license": "Device vendor proprietary (not redistributed)"
+  }
+}
